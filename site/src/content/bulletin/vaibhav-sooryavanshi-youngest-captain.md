@@ -1,7 +1,7 @@
 ---
 title: "Youngest Captain Ever: 15-Year-Old Vaibhav Sooryavanshi Leads Bihar in T20 History-Maker"
-author: "Preksha Dhiman"
-cover: "/images/bulletin/your-cover-image.png"
+author: "Aalia Mehrok"
+cover: "/images/bulletin/29NovSp.jpg"
 order: -17
 ---
 
