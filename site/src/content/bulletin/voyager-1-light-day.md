@@ -1,7 +1,7 @@
 ---
 title: "NASA's Voyager 1 Becomes the First Human-Made Spacecraft to Reach One Light-Day from Earth"
 author: "Preksha Dhiman"
-cover: "/images/bulletin/your-cover-image.png"
+cover: "/images/bulletin/29NovS.jpg"
 order: -16
 ---
 
@@ -27,4 +27,11 @@ Nearly five decades after launch, Voyager 1 is still travelling through interste
 
 <p>
 <strong>Summary:</strong> On November 18, 2026, NASA's Voyager 1 became the first human-made spacecraft to reach one light-day from Earth, about 25.9 billion kilometres away. A radio signal now takes roughly 24 hours to reach it, so a two-way exchange takes almost two days. Launched in 1977, the probe explored Jupiter and Saturn, captured the "Pale Blue Dot" image, and entered interstellar space in 2012. It also carries the Golden Record, a message for any extraterrestrial civilization. Although its power is slowly declining, Voyager 1 continues its journey, symbolising human curiosity, scientific progress and our desire to explore the unknown.
+</p>
+
+<p>
+<i>Sources:
+<a href="https://www.nasa.gov/news-release/nasas-voyager-1-makes-history-reaching-one-light-day-from-earth/" style="color:rgba(127, 170, 139, 1)" target="_blank">nasa.gov</a>,
+<a href="https://www.jpl.nasa.gov/missions/voyager-1/" style="color:rgba(127, 170, 139, 1)" target="_blank">jpl.nasa.gov</a>
+</i>
 </p>
